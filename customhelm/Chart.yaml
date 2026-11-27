@@ -4,3 +4,7 @@ description: A custom Helm chart for my deployment
 type: application
 version: 0.1.0
 appVersion: "1.0.0"
+dependencies:
+  - name: podinfo
+    version: 5.1.5
+    repository: https://stefanprodan.github.io/podinfo
