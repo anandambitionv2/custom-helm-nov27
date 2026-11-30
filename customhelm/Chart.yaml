@@ -8,6 +8,6 @@ dependencies:
   - name: podinfo
     version: 6.17.0
     repository: https://stefanprodan.github.io/podinfo
-  - name: jenkin-1
-    version: 5.14.3
+  - name: jenkins
+    version: 5.14.2
     repository: https://charts.jenkins.io
