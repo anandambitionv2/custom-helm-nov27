@@ -20,7 +20,7 @@ spec:
   interval: 1m
   path: ./
   prune: true
-  # serviceAccountName: tenant-a-reconciler
+  serviceAccountName: tenant-a-reconciler
   sourceRef:
     kind: GitRepository
     name: tenant-a-fraud-repo
